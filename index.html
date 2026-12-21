@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffe1e7">
+  <title>Для Тани с любовью</title>
+  <link rel="icon" href="assets/berry.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="decor" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><b></b><b></b><b></b><b></b>
+  </div>
+  <main>
+    <div class="card">
+      <div class="tape"></div>
+      <img class="cats" src="assets/cats.svg" alt="Два котика обнимают сердце">
+      <section id="intro">
+        <h1 tabindex="-1">Танюш, привет!</h1>
+        <p>Сотри туман, чтобы узнать секрет</p>
+        <div class="glass">
+          <strong>Ты мне очень<br>нравишься! <span>♥</span></strong>
+          <canvas aria-hidden="true"></canvas>
+          <svg class="hint" viewBox="0 0 220 140" aria-hidden="true">
+            <g stroke="white" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M110 115C95 106 35 64 58 34Q77 12 105 53C129 -1 175 22 161 56Q152 83 99 118" stroke-width="8"/>
+              <path d="M113 114C82 94 32 49 64 28M104 54Q125 8 153 26M155 72Q133 101 93 123" stroke-width="2.5"/>
+              <path d="M176 34l9-8m-7 19 14-2M44 69l-10 5m14 4-6 8" stroke-width="4"/>
+            </g>
+            <g class="hand" transform="translate(143 82) rotate(-23)">
+              <path d="M0 26V3C0-4 10-4 10 3V17C10 11 19 11 19 17V19C19 14 28 14 28 20V22C28 17 37 18 37 24V35Q36 45 32 48H9L-10 30C-16 23-8 17 0 26Z" fill="#fffaf7" stroke="#923952" stroke-width="3" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </div>
+        <button class="link" id="skip">Открыть сразу <span>→</span></button>
+        <button hidden id="next">Дальше →</button>
+      </section>
+      <section hidden id="invite">
+        <h1 tabindex="-1">Танюш, пойдёшь<br>со мной на свидание?</h1>
+        <div class="actions">
+          <button id="yes">Да, да, да!</button>
+          <button class="secondary" id="no">Нет</button>
+        </div>
+      </section>
+      <section hidden id="decline">
+        <h1 tabindex="-1">Я понимаю</h1>
+        <p>Спасибо за честность, Танюш. Хорошего тебе дня!</p>
+        <button class="link" data-back="invite">← Вернуться</button>
+      </section>
+      <section hidden id="activity">
+        <h1 tabindex="-1">Куда пойдём?</h1>
+        <div class="choices">
+          <button><span>🍿</span>Кино</button>
+          <button><span>☕</span>Кафе</button>
+          <button><span>🌷</span>Прогулка</button>
+          <button><span>🎳</span>Боулинг</button>
+        </div>
+        <button class="link" data-back="invite">← Назад</button>
+      </section>
+      <section hidden id="when">
+        <h1 tabindex="-1">Когда тебе удобно?</h1>
+        <p id="plan"></p>
+        <form>
+          <label>Дата<input type="date" required id="date"></label>
+          <label>Время<input type="time" required id="time"></label>
+          <p role="alert" id="error"></p>
+          <button>Готово ♥</button>
+        </form>
+        <button class="link" data-back="activity">← Изменить занятие</button>
+      </section>
+      <section hidden id="final">
+        <h1 tabindex="-1">Неважно, куда мы пойдём. Главное, что рядом будешь ты.</h1>
+        <p>Уже жду нашей встречи. Твой Паша ❤️</p>
+        <p id="message" tabindex="0"></p>
+        <a id="send" target="_blank" rel="noopener noreferrer">Открыть Telegram</a>
+        <small>Нажми «Отправить» в чате с @pash1ik</small>
+        <button id="copy" class="secondary">Скопировать сообщение</button>
+        <div role="status"></div>
+        <button class="link" data-back="when">← Изменить планы</button>
+      </section>
+    </div>
+    <footer>От Паши с любовью <span>♥</span></footer>
+  </main>
+</body>
+</html>

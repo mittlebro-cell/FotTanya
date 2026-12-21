@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR-код для Тани</title>
+  <link rel="icon" href="assets/berry.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/qrcode.js"></script>
+  <script defer src="qr.js"></script>
+  <style>
+    form {grid-template-columns: minmax(0,1fr)}
+    #code {width:min(100%,320px);display:block;margin:20px auto 0}
+    p {font-size:16px}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <div class="tape"></div>
+      <h1>QR-код для Тани</h1>
+      <p>Укажи публичный адрес приглашения. Код создаётся прямо в браузере.</p>
+      <form>
+        <label>Адрес сайта<input id="url" type="url" placeholder="https://…" required></label>
+        <button>Создать QR-код</button>
+      </form>
+      <p role="alert"></p>
+      <div hidden id="result">
+        <img id="code" alt="Розовый QR-код с сердечком">
+        <a class="link" download="for-tanya.png">Скачать PNG ↓</a>
+        <p>Перед печатью проверь ссылку камерой телефона. Сохрани белые поля.</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
